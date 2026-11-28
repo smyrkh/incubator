@@ -21,7 +21,7 @@ class Transclip:
             while sentence is None or sentence == log:
                 time.sleep(0.1)
 
-                sentence = pyperclip.paste()
+                sentence = " ".join(pyperclip.paste().split())
                 if sentence is None:
                     continue
 
